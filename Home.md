@@ -16,7 +16,7 @@ FEATURES:
   - Allow you to have an overview of problematic situations;
   - It is highly customizable, allowing three different kinds of comments and completely translatable.
   
-Check the wiki https://github.com/bakaburg1/Q-RED/wiki to learn how to use it!
+Start in the wiki from the "setup" page, to configure the app and then to the "how to use it" page
 
 **Italiano**
 
@@ -33,4 +33,4 @@ FUNZIONALITA'
   - Permette di avere una visione di insieme su situazioni problematiche;
   - È altamente customizzabile, permettendo di modificare i 3 tipi di appunti ed in generale qualunque altra etichetta della app. Utile per la traduzione in altre lingue.
 
-Vai su https://github.com/bakaburg1/Q-RED/wiki per imparare ad usare l'app!
+Iniziate dalla pagine wiki "configuraione" per impostare la app e poi leggete la pagina "come si usa" per farla partire.
