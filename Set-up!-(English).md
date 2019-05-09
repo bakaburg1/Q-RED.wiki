@@ -1,4 +1,4 @@
-You will need to insert the information about your reports in the spreadsheet "Report_data.xlsx", located in the folder.
+The first step is to insert the information about your reports in the spreadsheet "Report_data.xlsx", located in the folder.
 Each row of the spreadsheet refer to a report; you have to fill out:
   - The month and year of the report;
   - The report type;
@@ -19,6 +19,6 @@ In the app, you will find already a Report_data.xlsx file (with example data) an
 
 So, summing up:
   1. Choose your language and activate Report and Labels files by removing the final part of the names (or even better duplicated those files first as a backup).
-  2. Personalize your app by editing the Labels file (keep in mind that the column labels have to match with those in the Report file).
-  3. Add your data to the Report file.
+  2. Add your data to the Report file.
+  3. Personalize your app by editing the Labels file (keep in mind that the column labels have to match with those in the Report file).
   4. Double click on QRed
