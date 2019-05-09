@@ -13,7 +13,7 @@ Ad ogni modo non è obbligatorio utilizzare queste tre colonne per questo tipo d
 Nella cartella al momento sono presenti due tipi di file Report_data, con dei dati di esempio ed in due lingue. Per attivare il file dovete togliere il suffisso _it o _en dal file della lingua che volete utilizzare. 
 
 Infine dovete attivare il file "Labels.xlsx" sempre eliminando il suffisso dal file della lingua che vi interessa. Questo file inoltre, se volete, vi permette di customizzare tutti i testi della app, in modo da customizzarla per le vostre esigenze.  
-Notate che le prime 8 righe sono definite "Etichette di colonna"; questo vuol dire che devono essere concordanti con i nomi delle colonne del file Report_data, altrimenti la app non funzionerà. Per esempio se invece di "Note" volete usare come appunti "Proprietario", dovete cambiare il nome della colonna relativa nel file Report_Data e il nome nella riga giusta nel file Labels.
+Notate che le prime 8 righe sono definite "Etichette di colonna"; questo vuol dire che devono essere concordanti con i nomi delle colonne del file Report_data, altrimenti la app non funzionerà. Per esempio se invece di "Note" volete usare come appunti "Pagato", dovete cambiare il nome della colonna relativa nel file Report_Data e il nome nella riga giusta nel file Labels.
 IMPORTANTE: NON MODIFICARE MAI LA PRIMA COLONNA O L'APP SMETTERA' DI FUNZIONARE.
 
 Quindi riassumendo:
