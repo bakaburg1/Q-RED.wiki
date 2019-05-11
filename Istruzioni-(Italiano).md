@@ -21,3 +21,5 @@ Quindi riassumendo:
   2. Aggiungete le informazioni sui vostri report in Report_Data.
   3. Personalizzate la app modificando il file Labels (tenendo a mente che se modificate le Etichette di colonna dovete anche modificare le relative colonne in Report_Data.
   4. Fate partire la app aprendo QRed.
+
+Per chiudere la app dovete chiudere RStudio, non basterà chiudere la finestra nel browser!
