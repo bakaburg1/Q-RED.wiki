@@ -19,7 +19,7 @@ Infine dovete attivare il file "Labels.xlsx" sempre eliminando il suffisso dal f
 Notate che le prime 8 righe sono definite "Etichette di colonna"; questo vuol dire che devono essere concordanti con i nomi delle colonne del file Report_data, altrimenti la app non funzionerà. Per esempio se invece di "Note" volete usare come appunti "Pagato", dovete cambiare il nome della colonna relativa nel file Report_Data e il nome nella riga giusta nel file Labels.
 IMPORTANTE: NON MODIFICARE MAI LA PRIMA COLONNA O L'APP SMETTERA' DI FUNZIONARE.
 
-Infine potete far partire la app aprendo Q-RED. Attenzione, la prima apertura sarà particolamente lenta verranno installi tutti i pacchetti R necessari (ovviamente serve essere connessi ad internet).
+Adesso potete far partire la app aprendo Q-RED. Attenzione, la prima apertura sarà particolamente lenta verranno installi tutti i pacchetti R necessari (ovviamente serve essere connessi ad internet).
 
 Quindi riassumendo: 
 1. Scaricate R e RStudio.
